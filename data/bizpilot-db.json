@@ -1,0 +1,620 @@
+{
+  "businesses": [
+    {
+      "id": "biz-1",
+      "name": "Bharat Traders (Example Shop)",
+      "category": "General Retail",
+      "ownerName": "Amarnath Panchal",
+      "email": "contact@bharattraders.in",
+      "address": "Shop 14, MG Road, Bengaluru, Karnataka 560001",
+      "phone": "+91 98765 11001",
+      "gstin": "29AABCU9603R1ZM",
+      "paymentMethods": [
+        "UPI",
+        "Cash",
+        "Card",
+        "Udhaar"
+      ],
+      "currency": "INR",
+      "taxRate": 18
+    },
+    {
+      "id": "biz-1796871299032",
+      "name": "Kaveri Electronics",
+      "category": "Electronics Store",
+      "ownerName": "Raghav",
+      "email": "raghav@kaveri.in",
+      "address": "MG Road, Mysuru",
+      "phone": "+91 98450 99999",
+      "gstin": "29NEWSHOP0001Z5",
+      "paymentMethods": [
+        "UPI",
+        "Cash"
+      ],
+      "currency": "INR",
+      "taxRate": 18
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "businessId": "biz-1",
+      "sku": "ST-101",
+      "name": "Notebooks (A4 Ruled Pack)",
+      "category": "Stationery",
+      "purchasePrice": 120,
+      "unitPrice": 180,
+      "stock": 145,
+      "reorderLevel": 30,
+      "supplierId": "sup-1"
+    },
+    {
+      "id": "prod-2",
+      "businessId": "biz-1",
+      "sku": "ST-104",
+      "name": "Blue Gel Pens (Box of 20)",
+      "category": "Writing",
+      "purchasePrice": 165,
+      "unitPrice": 240,
+      "stock": 6,
+      "reorderLevel": 15,
+      "supplierId": "sup-1"
+    },
+    {
+      "id": "prod-3",
+      "businessId": "biz-1",
+      "sku": "ST-209",
+      "name": "A4 Printer Paper Ream",
+      "category": "Office Paper",
+      "purchasePrice": 230,
+      "unitPrice": 320,
+      "stock": 4,
+      "reorderLevel": 10,
+      "supplierId": "sup-2"
+    },
+    {
+      "id": "prod-4",
+      "businessId": "biz-1",
+      "sku": "ST-312",
+      "name": "Document Folders (Pack of 10)",
+      "category": "Filing",
+      "purchasePrice": 95,
+      "unitPrice": 150,
+      "stock": 95,
+      "reorderLevel": 20,
+      "supplierId": "sup-2"
+    },
+    {
+      "id": "prod-5",
+      "businessId": "biz-2",
+      "sku": "GR-101",
+      "name": "Sunflower Cooking Oil (5L)",
+      "category": "Groceries",
+      "purchasePrice": 540,
+      "unitPrice": 680,
+      "stock": 38,
+      "reorderLevel": 12,
+      "supplierId": "sup-3"
+    },
+    {
+      "id": "prod-6",
+      "businessId": "biz-2",
+      "sku": "GR-102",
+      "name": "Basmati Rice (10kg Bag)",
+      "category": "Grains",
+      "purchasePrice": 780,
+      "unitPrice": 980,
+      "stock": 5,
+      "reorderLevel": 10,
+      "supplierId": "sup-3"
+    },
+    {
+      "id": "prod-7",
+      "businessId": "biz-3",
+      "sku": "EL-201",
+      "name": "Wireless Earbuds Pro",
+      "category": "Audio",
+      "purchasePrice": 1100,
+      "unitPrice": 1699,
+      "stock": 22,
+      "reorderLevel": 8
+    },
+    {
+      "id": "prod-8",
+      "businessId": "biz-3",
+      "sku": "EL-202",
+      "name": "65W Fast USB-C Charger",
+      "category": "Accessories",
+      "purchasePrice": 650,
+      "unitPrice": 999,
+      "stock": 4,
+      "reorderLevel": 10
+    },
+    {
+      "id": "prod-9",
+      "businessId": "biz-4",
+      "sku": "CL-301",
+      "name": "Cotton Formal Shirt",
+      "category": "Apparel",
+      "purchasePrice": 550,
+      "unitPrice": 1199,
+      "stock": 34,
+      "reorderLevel": 10
+    },
+    {
+      "id": "prod-10",
+      "businessId": "biz-4",
+      "sku": "CL-302",
+      "name": "Slim Fit Denim Jeans",
+      "category": "Apparel",
+      "purchasePrice": 800,
+      "unitPrice": 1599,
+      "stock": 7,
+      "reorderLevel": 10
+    },
+    {
+      "id": "prod-11",
+      "businessId": "biz-5",
+      "sku": "BT-401",
+      "name": "Embroidered Silk Kurti Set",
+      "category": "Ethnic Wear",
+      "purchasePrice": 1450,
+      "unitPrice": 2850,
+      "stock": 16,
+      "reorderLevel": 6
+    },
+    {
+      "id": "prod-12",
+      "businessId": "biz-5",
+      "sku": "BT-402",
+      "name": "Handcrafted Organza Dupatta",
+      "category": "Accessories",
+      "purchasePrice": 480,
+      "unitPrice": 950,
+      "stock": 3,
+      "reorderLevel": 8
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-1",
+      "businessId": "biz-1",
+      "name": "Rahul Sharma",
+      "phone": "+91 98765 43210",
+      "email": "rahul@example.com",
+      "segment": "VIP",
+      "totalSpent": 18400,
+      "outstandingBalance": 0,
+      "createdAt": "2026-11-26T02:52:18.914Z"
+    },
+    {
+      "id": "cust-2",
+      "businessId": "biz-1",
+      "name": "Priya Nair",
+      "phone": "+91 98450 11223",
+      "email": "priya@example.com",
+      "segment": "Regular",
+      "totalSpent": 24900,
+      "outstandingBalance": 5100,
+      "createdAt": "2026-12-01T02:52:18.914Z"
+    },
+    {
+      "id": "cust-3",
+      "businessId": "biz-1",
+      "name": "Kiran Enterprises",
+      "phone": "+91 99001 77889",
+      "email": "accounts@kiranent.in",
+      "segment": "VIP",
+      "totalSpent": 41200,
+      "outstandingBalance": 3350,
+      "createdAt": "2026-12-06T02:52:18.914Z"
+    },
+    {
+      "id": "cust-4",
+      "businessId": "biz-2",
+      "name": "Anitha Rao",
+      "phone": "+91 97412 33445",
+      "segment": "Regular",
+      "totalSpent": 6400,
+      "outstandingBalance": 980,
+      "createdAt": "2026-12-07T02:52:18.914Z"
+    },
+    {
+      "id": "cust-5",
+      "businessId": "biz-3",
+      "name": "Arjun Verma",
+      "phone": "+91 98860 99881",
+      "segment": "VIP",
+      "totalSpent": 15400,
+      "outstandingBalance": 0,
+      "createdAt": "2026-12-08T02:52:18.914Z"
+    },
+    {
+      "id": "cust-6",
+      "businessId": "biz-4",
+      "name": "Deepak Kumar",
+      "phone": "+91 99160 12345",
+      "segment": "Regular",
+      "totalSpent": 8900,
+      "outstandingBalance": 1200,
+      "createdAt": "2026-12-08T02:52:18.914Z"
+    },
+    {
+      "id": "cust-7",
+      "businessId": "biz-5",
+      "name": "Meera Hegde",
+      "phone": "+91 98451 67890",
+      "segment": "VIP",
+      "totalSpent": 19800,
+      "outstandingBalance": 0,
+      "createdAt": "2026-12-09T02:52:18.914Z"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sup-1",
+      "businessId": "biz-1",
+      "name": "Navneet Paper & Pens Distributors",
+      "contact": "+91 98201 55443",
+      "category": "Stationery",
+      "outstandingPayable": 4200
+    },
+    {
+      "id": "sup-2",
+      "businessId": "biz-1",
+      "name": "Metro Office Supplies Co.",
+      "contact": "+91 98111 22334",
+      "category": "Office Paper",
+      "outstandingPayable": 0
+    },
+    {
+      "id": "sup-3",
+      "businessId": "biz-2",
+      "name": "Karnataka Agro Wholesale",
+      "contact": "+91 94480 66778",
+      "category": "Groceries",
+      "outstandingPayable": 8500
+    },
+    {
+      "id": "sup-4",
+      "businessId": "biz-3",
+      "name": "TechDistributors India",
+      "contact": "+91 98455 77112",
+      "category": "Electronics",
+      "outstandingPayable": 6200
+    },
+    {
+      "id": "sup-5",
+      "businessId": "biz-4",
+      "name": "Surat Textile Mills",
+      "contact": "+91 98250 88221",
+      "category": "Clothing",
+      "outstandingPayable": 3100
+    },
+    {
+      "id": "sup-6",
+      "businessId": "biz-5",
+      "name": "Jaipur Artisans & Silk House",
+      "contact": "+91 98290 44110",
+      "category": "Boutique Fabrics",
+      "outstandingPayable": 2500
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1",
+      "businessId": "biz-1",
+      "invoiceNumber": "INV-2026-041",
+      "customerId": "cust-1",
+      "customerName": "Rahul Sharma",
+      "items": [
+        {
+          "productId": "prod-1",
+          "sku": "ST-101",
+          "name": "Notebooks (A4 Ruled Pack)",
+          "quantity": 20,
+          "unitPrice": 180,
+          "lineTotal": 3600
+        }
+      ],
+      "subtotal": 3600,
+      "discount": 0,
+      "gstRate": 18,
+      "gstAmount": 648,
+      "totalAmount": 4248,
+      "paymentMethod": "UPI",
+      "status": "paid",
+      "createdAt": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "inv-2",
+      "businessId": "biz-1",
+      "invoiceNumber": "INV-2026-042",
+      "customerId": "cust-2",
+      "customerName": "Priya Nair",
+      "items": [
+        {
+          "productId": "prod-3",
+          "sku": "ST-209",
+          "name": "A4 Printer Paper Ream",
+          "quantity": 10,
+          "unitPrice": 320,
+          "lineTotal": 3200
+        },
+        {
+          "productId": "prod-4",
+          "sku": "ST-312",
+          "name": "Document Folders (Pack of 10)",
+          "quantity": 8,
+          "unitPrice": 150,
+          "lineTotal": 1200
+        }
+      ],
+      "subtotal": 4400,
+      "discount": 78,
+      "gstRate": 18,
+      "gstAmount": 778,
+      "totalAmount": 5100,
+      "paymentMethod": "Udhaar",
+      "status": "unpaid",
+      "createdAt": "2026-12-09T02:52:18.914Z"
+    },
+    {
+      "id": "inv-3",
+      "businessId": "biz-1",
+      "invoiceNumber": "INV-2026-043",
+      "customerId": "cust-3",
+      "customerName": "Kiran Enterprises",
+      "items": [
+        {
+          "productId": "prod-1",
+          "sku": "ST-101",
+          "name": "Notebooks (A4 Ruled Pack)",
+          "quantity": 15,
+          "unitPrice": 180,
+          "lineTotal": 2700
+        }
+      ],
+      "subtotal": 2700,
+      "discount": 0,
+      "gstRate": 18,
+      "gstAmount": 486,
+      "totalAmount": 3186,
+      "paymentMethod": "Cash",
+      "status": "paid",
+      "createdAt": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "inv-4",
+      "businessId": "biz-2",
+      "invoiceNumber": "INV-2026-101",
+      "customerId": "cust-4",
+      "customerName": "Anitha Rao",
+      "items": [
+        {
+          "productId": "prod-5",
+          "sku": "GR-101",
+          "name": "Sunflower Cooking Oil (5L)",
+          "quantity": 4,
+          "unitPrice": 680,
+          "lineTotal": 2720
+        }
+      ],
+      "subtotal": 2720,
+      "discount": 0,
+      "gstRate": 5,
+      "gstAmount": 136,
+      "totalAmount": 2856,
+      "paymentMethod": "UPI",
+      "status": "paid",
+      "createdAt": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "inv-5",
+      "businessId": "biz-3",
+      "invoiceNumber": "INV-2026-201",
+      "customerId": "cust-5",
+      "customerName": "Arjun Verma",
+      "items": [
+        {
+          "productId": "prod-7",
+          "sku": "EL-201",
+          "name": "Wireless Earbuds Pro",
+          "quantity": 3,
+          "unitPrice": 1699,
+          "lineTotal": 5097
+        }
+      ],
+      "subtotal": 5097,
+      "discount": 0,
+      "gstRate": 18,
+      "gstAmount": 917,
+      "totalAmount": 6014,
+      "paymentMethod": "Card",
+      "status": "paid",
+      "createdAt": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "inv-6",
+      "businessId": "biz-4",
+      "invoiceNumber": "INV-2026-301",
+      "customerId": "cust-6",
+      "customerName": "Deepak Kumar",
+      "items": [
+        {
+          "productId": "prod-9",
+          "sku": "CL-301",
+          "name": "Cotton Formal Shirt",
+          "quantity": 3,
+          "unitPrice": 1199,
+          "lineTotal": 3597
+        }
+      ],
+      "subtotal": 3597,
+      "discount": 0,
+      "gstRate": 12,
+      "gstAmount": 432,
+      "totalAmount": 4029,
+      "paymentMethod": "UPI",
+      "status": "paid",
+      "createdAt": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "inv-7",
+      "businessId": "biz-5",
+      "invoiceNumber": "INV-2026-401",
+      "customerId": "cust-7",
+      "customerName": "Meera Hegde",
+      "items": [
+        {
+          "productId": "prod-11",
+          "sku": "BT-401",
+          "name": "Embroidered Silk Kurti Set",
+          "quantity": 2,
+          "unitPrice": 2850,
+          "lineTotal": 5700
+        }
+      ],
+      "subtotal": 5700,
+      "discount": 0,
+      "gstRate": 12,
+      "gstAmount": 684,
+      "totalAmount": 6384,
+      "paymentMethod": "Card",
+      "status": "paid",
+      "createdAt": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "inv-1796871312290",
+      "businessId": "biz-1796871299032",
+      "invoiceNumber": "INV-2026-048",
+      "customerName": "Rahul Sharma",
+      "items": [
+        {
+          "productId": "custom-1796871312290",
+          "sku": "CUSTOM",
+          "name": "Smart Speaker",
+          "quantity": 2,
+          "unitPrice": 1000,
+          "lineTotal": 2000
+        }
+      ],
+      "subtotal": 2000,
+      "discount": 0,
+      "gstRate": 18,
+      "gstAmount": 360,
+      "totalAmount": 2360,
+      "paymentMethod": "UPI",
+      "status": "paid",
+      "createdAt": "2026-12-10T02:55:12.290Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "businessId": "biz-1",
+      "category": "Rent & Utilities",
+      "lossType": "Operating",
+      "description": "Shop Electricity & Internet",
+      "amount": 2400,
+      "date": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "exp-2",
+      "businessId": "biz-1",
+      "category": "Damaged Stock",
+      "lossType": "Discount/Damage",
+      "description": "Water-damaged paper reams",
+      "amount": 800,
+      "date": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "exp-3",
+      "businessId": "biz-2",
+      "category": "Spoilage",
+      "lossType": "Wastage/Spoilage",
+      "description": "Perishable vegetable spoilage",
+      "amount": 650,
+      "date": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "exp-4",
+      "businessId": "biz-3",
+      "category": "Warranty Replacement",
+      "lossType": "Discount/Damage",
+      "description": "Defective cable return",
+      "amount": 950,
+      "date": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "exp-5",
+      "businessId": "biz-4",
+      "category": "Store Staff & Rent",
+      "lossType": "Operating",
+      "description": "Daily store overhead",
+      "amount": 1100,
+      "date": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "exp-6",
+      "businessId": "biz-5",
+      "category": "Tailoring & Packaging",
+      "lossType": "Operating",
+      "description": "Boutique alteration & boxes",
+      "amount": 1450,
+      "date": "2026-12-10T02:52:18.914Z"
+    }
+  ],
+  "stockMovements": [
+    {
+      "id": "stk-1",
+      "businessId": "biz-1",
+      "productName": "Notebooks (A4 Ruled Pack)",
+      "change": -20,
+      "reason": "Invoice INV-2026-041",
+      "createdAt": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "stk-2",
+      "businessId": "biz-1",
+      "productName": "A4 Printer Paper Ream",
+      "change": -10,
+      "reason": "Invoice INV-2026-042",
+      "createdAt": "2026-12-09T02:52:18.914Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-1",
+      "businessId": "biz-1",
+      "actor": "Billing Agent",
+      "action": "INVOICE_CREATED",
+      "summary": "Generated INV-2026-041 for Rahul Sharma (₹4,248 via UPI)",
+      "createdAt": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "aud-2",
+      "businessId": "biz-1",
+      "actor": "Inventory Agent",
+      "action": "LOW_STOCK_ALERT",
+      "summary": "Detected low stock on Blue Gel Pens (6) & A4 Paper Ream (4)",
+      "createdAt": "2026-12-10T02:52:18.914Z"
+    },
+    {
+      "id": "aud-1796871299032",
+      "businessId": "biz-1796871299032",
+      "actor": "Owner",
+      "action": "SHOP_CREATED",
+      "summary": "Registered Kaveri Electronics (Electronics Store) accepting UPI, Cash.",
+      "createdAt": "2026-12-10T02:54:59.032Z"
+    },
+    {
+      "id": "aud-1796871312290",
+      "businessId": "biz-1796871299032",
+      "actor": "Billing Agent",
+      "action": "INVOICE_CREATED",
+      "summary": "Created INV-2026-048 for Rahul Sharma (₹2,360)",
+      "createdAt": "2026-12-10T02:55:12.290Z"
+    }
+  ]
+}
